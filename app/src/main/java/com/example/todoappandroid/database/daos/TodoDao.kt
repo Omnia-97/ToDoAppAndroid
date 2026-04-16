@@ -22,5 +22,5 @@ interface TodoDao {
     fun getAllTasks(): List<Task>
 
     @Query("SELECT * FROM task WHERE date = :filterDate")
-    fun getTaskById(filterDate : Long): List<Task>
+    fun getTaskById(filterDate: Long): List<Task>
 }
